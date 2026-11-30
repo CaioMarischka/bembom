@@ -1,5 +1,10 @@
 [
   {
+    "label": "23 a 29 de novembro",
+    "date": "2026-11-30",
+    "file": "historico/2026-11-30.json"
+  },
+  {
     "label": "16 a 22 de novembro",
     "date": "2026-11-23",
     "file": "historico/2026-11-23.json"
