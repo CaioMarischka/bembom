@@ -1,0 +1,302 @@
+{
+  "weekLabel": "7 a 13 de dezembro",
+  "motivational": "Constância vale mais que perfeição: cada refeição bem cuidada é um gesto de carinho com o seu corpo. Siga no seu ritmo, um dia de cada vez.",
+  "adults": [
+    {
+      "day": "Segunda-feira",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Omelete de 3 ovos com queijo, acompanhada de pão integral e mamão",
+          "g": "3 ovos (150g) · 20g queijo · 2 fatias de pão integral (50g) · 100g mamão"
+        },
+        "Almoço": {
+          "txt": "Sobrecoxa de frango assada com alho, acompanhada de arroz, feijão e salada de cenoura e abobrinha",
+          "g": "150g sobrecoxa · 100g arroz · 80g feijão · 30g cenoura · 50g abobrinha"
+        },
+        "Lanche da Tarde": {
+          "txt": "Iogurte natural com banana e aveia",
+          "g": "170g iogurte natural · 100g banana · 15g aveia"
+        },
+        "Jantar": {
+          "txt": "Carne moída refogada, acompanhada de purê de batata e salada de brócolis",
+          "g": "150g carne moída · 150g purê de batata · 60g brócolis"
+        }
+      }
+    },
+    {
+      "day": "Terça-feira",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Tapioca recheada com queijo, acompanhada de 2 ovos cozidos e maçã",
+          "g": "2 colheres de tapioca (30g) · 20g queijo · 2 ovos (100g) · 100g maçã"
+        },
+        "Almoço": {
+          "txt": "Peito de frango grelhado com orégano, acompanhado de arroz, feijão e couve-flor refogada",
+          "g": "150g peito de frango · 100g arroz · 80g feijão · 80g couve-flor"
+        },
+        "Lanche da Tarde": {
+          "txt": "Vitamina de leite com mamão e whey protein",
+          "g": "200ml leite · 100g mamão · 30g whey protein"
+        },
+        "Jantar": {
+          "txt": "Bife magro grelhado com alho, acompanhado de batata doce assada e salada de repolho",
+          "g": "150g bife magro · 150g batata doce · 50g repolho"
+        }
+      }
+    },
+    {
+      "day": "Quarta-feira",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Mingau de aveia com leite e banana, acompanhado de 2 ovos mexidos",
+          "g": "40g aveia · 200ml leite · 100g banana · 2 ovos (100g)"
+        },
+        "Almoço": {
+          "txt": "Carne moída refogada com alho, acompanhada de arroz, feijão e salada de abobrinha e repolho",
+          "g": "150g carne moída · 100g arroz · 80g feijão · 50g abobrinha · 30g repolho"
+        },
+        "Lanche da Tarde": {
+          "txt": "Pão integral com queijo, acompanhado de maçã",
+          "g": "2 fatias de pão integral (50g) · 30g queijo · 100g maçã"
+        },
+        "Jantar": {
+          "txt": "Sobrecoxa de frango ao forno, acompanhada de abóbora assada e salada de couve-flor",
+          "g": "150g sobrecoxa · 150g abóbora · 60g couve-flor"
+        }
+      }
+    },
+    {
+      "day": "Quinta-feira",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Omelete de 3 ovos com queijo, acompanhada de tapioca e mamão",
+          "g": "3 ovos (150g) · 20g queijo · 2 colheres de tapioca (30g) · 100g mamão"
+        },
+        "Almoço": {
+          "txt": "Fígado bovino acebolado com alho, acompanhado de arroz, feijão e salada de cenoura e brócolis",
+          "g": "150g fígado bovino · 100g arroz · 80g feijão · 30g cenoura · 50g brócolis"
+        },
+        "Lanche da Tarde": {
+          "txt": "Iogurte natural com maçã e aveia",
+          "g": "170g iogurte natural · 100g maçã · 15g aveia"
+        },
+        "Jantar": {
+          "txt": "Peito de frango grelhado, acompanhado de purê de batata doce e salada de abobrinha",
+          "g": "150g peito de frango · 150g purê de batata doce · 60g abobrinha"
+        }
+      }
+    },
+    {
+      "day": "Sexta-feira",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Pão integral com ovo mexido e queijo, acompanhado de banana",
+          "g": "2 fatias de pão integral (50g) · 3 ovos (150g) · 20g queijo · 100g banana"
+        },
+        "Almoço": {
+          "txt": "Sobrecoxa de frango grelhada, acompanhada de arroz, feijão e brócolis refogado",
+          "g": "150g sobrecoxa · 100g arroz · 80g feijão · 80g brócolis"
+        },
+        "Lanche da Tarde": {
+          "txt": "Vitamina de leite com banana e whey protein",
+          "g": "200ml leite · 100g banana · 30g whey protein"
+        },
+        "Jantar": {
+          "txt": "Sardinha assada com alho, acompanhada de batata cozida e salada de repolho e cenoura",
+          "g": "1 lata de sardinha (120g) · 150g batata · 40g repolho · 30g cenoura"
+        }
+      }
+    },
+    {
+      "day": "Sábado",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Tapioca recheada com ovo mexido e queijo, acompanhada de maçã",
+          "g": "2 colheres de tapioca (30g) · 3 ovos (150g) · 20g queijo · 100g maçã"
+        },
+        "Almoço": {
+          "txt": "Bife magro grelhado, acompanhado de arroz, feijão e salada de couve-flor e cenoura",
+          "g": "150g bife magro · 100g arroz · 80g feijão · 50g couve-flor · 30g cenoura"
+        },
+        "Lanche da Tarde": {
+          "txt": "Iogurte natural com mamão e aveia",
+          "g": "170g iogurte natural · 100g mamão · 15g aveia"
+        },
+        "Jantar": {
+          "txt": "Escondidinho de batata com carne moída, acompanhado de salada de brócolis",
+          "g": "150g carne moída · 150g batata · 60g brócolis"
+        }
+      }
+    },
+    {
+      "day": "Domingo",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Mingau de aveia com leite e mamão, acompanhado de 2 ovos cozidos",
+          "g": "40g aveia · 200ml leite · 100g mamão · 2 ovos (100g)"
+        },
+        "Almoço": {
+          "txt": "Sobrecoxa de frango assada com orégano, acompanhada de arroz, feijão e abobrinha refogada",
+          "g": "150g sobrecoxa · 100g arroz · 80g feijão · 80g abobrinha"
+        },
+        "Lanche da Tarde": {
+          "txt": "Pão integral com queijo, acompanhado de banana",
+          "g": "2 fatias de pão integral (50g) · 30g queijo · 100g banana"
+        },
+        "Jantar": {
+          "txt": "Omelete de 4 ovos com queijo, acompanhada de abóbora assada e salada de couve-flor",
+          "g": "4 ovos (200g) · 20g queijo · 150g abóbora · 60g couve-flor"
+        }
+      }
+    }
+  ],
+  "kids": [
+    {
+      "day": "Segunda-feira",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Tapioca com ovo mexido e queijo, acompanhada de mamão",
+          "g": "1 colher de tapioca (15g) · 1 ovo (50g) · 15g queijo · 80g mamão"
+        },
+        "Almoço": {
+          "txt": "Sobrecoxa desfiada com arroz, feijão e cenoura cozida",
+          "g": "70g sobrecoxa · 70g arroz · 60g feijão · 30g cenoura"
+        },
+        "Lanche da Tarde": {
+          "txt": "Iogurte natural com banana e aveia",
+          "g": "120g iogurte natural · 70g banana · 10g aveia"
+        },
+        "Jantar": {
+          "txt": "Carne moída refogada com purê de batata e brócolis picado",
+          "g": "70g carne moída · 120g purê de batata · 30g brócolis"
+        }
+      }
+    },
+    {
+      "day": "Terça-feira",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Pão integral com queijo e leite, acompanhado de maçã",
+          "g": "1 fatia de pão integral (25g) · 15g queijo · 150ml leite · 70g maçã"
+        },
+        "Almoço": {
+          "txt": "Peito de frango desfiado com arroz, feijão e couve-flor cozida",
+          "g": "70g peito de frango · 70g arroz · 60g feijão · 40g couve-flor"
+        },
+        "Lanche da Tarde": {
+          "txt": "Leite com mamão picado",
+          "g": "150ml leite · 70g mamão"
+        },
+        "Jantar": {
+          "txt": "Bife magro em tirinhas com batata doce assada e repolho cozido",
+          "g": "70g bife magro · 100g batata doce · 30g repolho"
+        }
+      }
+    },
+    {
+      "day": "Quarta-feira",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Mingau de aveia com leite e banana",
+          "g": "30g aveia · 150ml leite · 70g banana"
+        },
+        "Almoço": {
+          "txt": "Carne moída refogada com arroz, feijão e abobrinha cozida",
+          "g": "70g carne moída · 70g arroz · 60g feijão · 40g abobrinha"
+        },
+        "Lanche da Tarde": {
+          "txt": "Pão integral com queijo",
+          "g": "1 fatia de pão integral (25g) · 15g queijo · 70g maçã"
+        },
+        "Jantar": {
+          "txt": "Sobrecoxa desfiada com abóbora assada e couve-flor cozida",
+          "g": "70g sobrecoxa · 100g abóbora · 30g couve-flor"
+        }
+      }
+    },
+    {
+      "day": "Quinta-feira",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Omelete de 2 ovos com queijo, acompanhada de mamão",
+          "g": "2 ovos (100g) · 15g queijo · 80g mamão"
+        },
+        "Almoço": {
+          "txt": "Fígado bovino bem cozido em tirinhas com arroz, feijão e cenoura cozida",
+          "g": "60g fígado bovino · 70g arroz · 60g feijão · 30g cenoura"
+        },
+        "Lanche da Tarde": {
+          "txt": "Iogurte natural com maçã e aveia",
+          "g": "120g iogurte natural · 70g maçã · 10g aveia"
+        },
+        "Jantar": {
+          "txt": "Peito de frango desfiado com purê de batata doce e abobrinha cozida",
+          "g": "70g peito de frango · 120g purê de batata doce · 40g abobrinha"
+        }
+      }
+    },
+    {
+      "day": "Sexta-feira",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Tapioca com queijo, acompanhada de 1 ovo cozido e banana",
+          "g": "1 colher de tapioca (15g) · 15g queijo · 1 ovo (50g) · 70g banana"
+        },
+        "Almoço": {
+          "txt": "Sobrecoxa desfiada com arroz, feijão e brócolis bem picado",
+          "g": "70g sobrecoxa · 70g arroz · 60g feijão · 40g brócolis"
+        },
+        "Lanche da Tarde": {
+          "txt": "Leite com banana amassada e aveia",
+          "g": "150ml leite · 70g banana · 10g aveia"
+        },
+        "Jantar": {
+          "txt": "Omelete de 2 ovos com queijo, acompanhada de batata cozida e cenoura cozida",
+          "g": "2 ovos (100g) · 15g queijo · 100g batata · 30g cenoura"
+        }
+      }
+    },
+    {
+      "day": "Sábado",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Mingau de aveia com leite e maçã",
+          "g": "30g aveia · 150ml leite · 70g maçã"
+        },
+        "Almoço": {
+          "txt": "Bife magro em tirinhas com arroz, feijão e couve-flor cozida",
+          "g": "70g bife magro · 70g arroz · 60g feijão · 40g couve-flor"
+        },
+        "Lanche da Tarde": {
+          "txt": "Iogurte natural com mamão",
+          "g": "120g iogurte natural · 70g mamão"
+        },
+        "Jantar": {
+          "txt": "Carne moída refogada com escondidinho de batata e brócolis cozido",
+          "g": "70g carne moída · 120g batata · 30g brócolis"
+        }
+      }
+    },
+    {
+      "day": "Domingo",
+      "meals": {
+        "Café da Manhã": {
+          "txt": "Pão integral com ovo mexido, acompanhado de banana",
+          "g": "1 fatia de pão integral (25g) · 1 ovo (50g) · 70g banana"
+        },
+        "Almoço": {
+          "txt": "Sobrecoxa assada desfiada com arroz, feijão e abobrinha cozida",
+          "g": "70g sobrecoxa · 70g arroz · 60g feijão · 40g abobrinha"
+        },
+        "Lanche da Tarde": {
+          "txt": "Pão integral com queijo e leite",
+          "g": "1 fatia de pão integral (25g) · 15g queijo · 150ml leite"
+        },
+        "Jantar": {
+          "txt": "Peito de frango desfiado com purê de abóbora e repolho cozido",
+          "g": "70g peito de frango · 120g purê de abóbora · 30g repolho"
+        }
+      }
+    }
+  ]
+}
